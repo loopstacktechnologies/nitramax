@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="520" viewBox="0 0 720 520">
+  <defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#dcebea"/><stop offset="1" stop-color="#91bab8"/></linearGradient></defs>
+  <rect width="720" height="520" fill="url(#sky)"/>
+  <circle cx="610" cy="92" r="48" fill="#ffb547" opacity=".75"/>
+  <g fill="#e9f1f1" stroke="#17384d" stroke-width="5"><rect x="84" y="195" width="250" height="235" rx="8"/><rect x="355" y="255" width="180" height="175" rx="8"/><rect x="545" y="170" width="110" height="260" rx="8"/></g>
+  <g fill="#91b7b7" stroke="#17384d" stroke-width="4"><rect x="115" y="230" width="70" height="95" rx="5"/><rect x="215" y="230" width="70" height="95" rx="5"/><rect x="385" y="290" width="55" height="95" rx="5"/><rect x="465" y="290" width="40" height="95" rx="5"/></g>
+  <g fill="#19b6a7" stroke="#17384d" stroke-width="5"><rect x="552" y="200" width="96" height="230" rx="10"/></g>
+  <path d="M0 430C150 390 270 470 390 420s210 20 330-35v135H0Z" fill="#071a2b" opacity=".82"/>
+  <text x="360" y="495" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="16" letter-spacing="3">INDUSTRIAL FACILITY PLACEHOLDER</text>
+</svg>
